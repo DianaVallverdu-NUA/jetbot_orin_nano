@@ -14,24 +14,17 @@ class Robot():
         # constructor code will go here
         # the constructor should initialise the the MotorKit
         # and store the MotorKit into a self.kit object
-        self.kit = MotorKit()
         print("function not yet defined")
 
     def set_motors(self, left_speed, right_speed):
         # set motors should set the left / right speed of the jetbot mottor to appropriate values
         # check the example code on the link above to figure out how to do that
-        print("new print")
         # accessing the self.kit object
-        self.kit.motor1.throttle = left_speed
-        self.kit.motor2.throttle = right_speed
         print("function not yet defined")
                 
     def forward(self, speed=1.0):
         # forward should set the motor to move forward
         # check the example code on the link above to figure out how to do that
-        print("asking forward?")
-        self.kit.motor1.throttle = speed
-        self.kit.motor2.throttle = speed
         # accessing the self.kit object
         print("function not yet defined")
         
